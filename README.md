@@ -8,6 +8,8 @@ Die signierte APK benötigt Android 8.0 oder neuer. Lade sie auf dein Android-Ge
 
 ## Updates
 
-Installiere Version 1.9.0 einmal über den APK-Download, wenn du von 1.8.0 kommst. Ab 1.9.0 sucht Hauling Dispatch beim Start und über **Updates** in der Kopfzeile ohne GitHub-Anmeldung nach neuen Versionen. Bei einem verfügbaren Update prüft die App die APK vor der Installation. Du bestätigst das Update im Android-Systemdialog.
+Wenn du von 1.8.0 kommst, installiere die aktuelle APK einmal über den Download oben. Ab 1.9.0 prüft die App beim Start und über **Updates** ohne GitHub-Anmeldung auf neue Versionen.
+
+Ab 1.10.0 kannst du unter **Updates** die Option **Updates automatisch herunterladen und installieren** einschalten. Die Einstellung ist standardmäßig aus. Wenn du sie aktivierst, lädt die App neue Versionen beim Start herunter, prüft die APK und übergibt die Installation an Android. Wenn Android eine Bestätigung verlangt, erscheint der Systemdialog.
 
 Zum [Hauling Dispatch Hauptprojekt und den Windows-Downloads](https://github.com/Hermion1337/Hauling-Dispatch).
