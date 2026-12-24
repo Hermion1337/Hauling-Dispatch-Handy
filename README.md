@@ -6,6 +6,8 @@ Hauling Dispatch ist ein Tourenplaner für Star Citizen. Auf Android funktionier
 
 Die signierte APK benötigt Android 8.0 oder neuer. Lade sie auf dein Android-Gerät und öffne die Datei zur Installation. Beim Release findest du auch die SHA-256-Prüfsumme.
 
+Ab 1.11.0 kannst du die Karte in Hauling und Mining mit zwei Fingern vergrößern oder verkleinern. Mit einem Finger verschiebst du die Karte.
+
 ## Updates
 
 Wenn du von 1.8.0 kommst, installiere die aktuelle APK einmal über den Download oben. Ab 1.9.0 prüft die App beim Start und über **Updates** ohne GitHub-Anmeldung auf neue Versionen.
