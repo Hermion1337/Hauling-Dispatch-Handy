@@ -12,6 +12,8 @@ Ab 1.12.0 kannst du unter **Hauling → Stopps → Oberflächenstandorte** einen
 
 Ab **1.13.0** öffnet ein Tipp auf einen Planeten oder Mond auf der Hauling-Karte seine Ortsliste. Tippe auf einen Ort, um ihn als Stopp hinzuzufügen. Ein zweiter Tipp auf denselben Ort entfernt ihn wieder.
 
+Ab **1.14.0** öffnet ein Tipp auf einen Planeten oder Mond seine eigene Oberflächenkarte. Tippe auf eine Markierung, um den Ort zur Tour hinzuzufügen oder wieder zu entfernen. Die Karte lässt sich mit zwei Fingern zoomen. Mit **Systemkarte** oder Androids Zurück-Taste kommst du zur vorherigen Kartenansicht.
+
 ## Updates
 
 Wenn du von 1.8.0 kommst, installiere die aktuelle APK einmal über den Download oben. Ab 1.9.0 prüft die App beim Start und über **Updates** ohne GitHub-Anmeldung auf neue Versionen.
