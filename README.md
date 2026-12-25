@@ -10,6 +10,8 @@ Ab 1.11.0 kannst du die Karte in Hauling und Mining mit zwei Fingern vergrößer
 
 Ab 1.12.0 kannst du unter **Hauling → Stopps → Oberflächenstandorte** einen Planeten oder Mond wählen und seine Landezonen, Außenposten und weitere benannte Orte als Stopps hinzufügen. Dieselben Ziele findest du über die Stoppsuche. Der Katalog umfasst 541 Oberflächenstandorte aus Star Citizen 4.10.3 LIVE und Alpha 5.0. Darunter sind 29 Ziele auf Nyx I.
 
+Ab **1.13.0** öffnet ein Tipp auf einen Planeten oder Mond auf der Hauling-Karte seine Ortsliste. Tippe auf einen Ort, um ihn als Stopp hinzuzufügen. Ein zweiter Tipp auf denselben Ort entfernt ihn wieder.
+
 ## Updates
 
 Wenn du von 1.8.0 kommst, installiere die aktuelle APK einmal über den Download oben. Ab 1.9.0 prüft die App beim Start und über **Updates** ohne GitHub-Anmeldung auf neue Versionen.
