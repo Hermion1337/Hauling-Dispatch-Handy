@@ -8,6 +8,8 @@ Die signierte APK benötigt Android 8.0 oder neuer. Lade sie auf dein Android-Ge
 
 Ab 1.11.0 kannst du die Karte in Hauling und Mining mit zwei Fingern vergrößern oder verkleinern. Mit einem Finger verschiebst du die Karte.
 
+Ab 1.12.0 kannst du unter **Hauling → Stopps → Oberflächenstandorte** einen Planeten oder Mond wählen und seine Landezonen, Außenposten und weitere benannte Orte als Stopps hinzufügen. Dieselben Ziele findest du über die Stoppsuche. Der Katalog umfasst 541 Oberflächenstandorte aus Star Citizen 4.10.3 LIVE und Alpha 5.0. Darunter sind 29 Ziele auf Nyx I.
+
 ## Updates
 
 Wenn du von 1.8.0 kommst, installiere die aktuelle APK einmal über den Download oben. Ab 1.9.0 prüft die App beim Start und über **Updates** ohne GitHub-Anmeldung auf neue Versionen.
