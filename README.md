@@ -14,6 +14,10 @@ Ab **1.13.0** öffnet ein Tipp auf einen Planeten oder Mond auf der Hauling-Kart
 
 Ab **1.14.0** öffnet ein Tipp auf einen Planeten oder Mond seine eigene Oberflächenkarte. Tippe auf eine Markierung, um den Ort zur Tour hinzuzufügen oder wieder zu entfernen. Die Karte lässt sich mit zwei Fingern zoomen. Mit **Systemkarte** oder Androids Zurück-Taste kommst du zur vorherigen Kartenansicht.
 
+Ab **1.15.0** zeigt die Oberflächenkarte sechs Geländeillustrationen für Fels, Wüste, Eis, Küsten, Stadtlandschaften und Wolkenbänder. Die Bilder sind in der App enthalten und erscheinen auch offline. Du kannst Orte direkt über die Markierungen als Stopps auswählen.
+
+Vier Texturen wurden für Hauling Dispatch erstellt. Die Wolkenkarte verwendet Cassini-Aufnahmen von NASA/JPL/Space Science Institute. Die gemäßigte Variante verwendet eine Aufnahme von Joshua Stevens/NASA Earth Observatory mit Landsat-Daten des USGS. [Cassini-Wolkenkarte](https://science.nasa.gov/photojournal/cassinis-best-maps-of-jupiter-cylindrical-map/) · [Landsat-Aufnahme](https://science.nasa.gov/earth/earth-observatory/making-waves-in-marlborough-sounds-91668/)
+
 ## Updates
 
 Wenn du von 1.8.0 kommst, installiere die aktuelle APK einmal über den Download oben. Ab 1.9.0 prüft die App beim Start und über **Updates** ohne GitHub-Anmeldung auf neue Versionen.
