@@ -18,6 +18,8 @@ Ab **1.15.0** zeigt die Oberflächenkarte sechs Geländeillustrationen für Fels
 
 Vier Texturen wurden für Hauling Dispatch erstellt. Die Wolkenkarte verwendet Cassini-Aufnahmen von NASA/JPL/Space Science Institute. Die gemäßigte Variante verwendet eine Aufnahme von Joshua Stevens/NASA Earth Observatory mit Landsat-Daten des USGS. [Cassini-Wolkenkarte](https://science.nasa.gov/photojournal/cassinis-best-maps-of-jupiter-cylindrical-map/) · [Landsat-Aufnahme](https://science.nasa.gov/earth/earth-observatory/making-waves-in-marlborough-sounds-91668/)
 
+Ab **1.16.0** öffnet ein Tipp auf einen Planeten oder Mond dessen drehbare 3D-Kugel. Ziehe mit einem Finger, um die Kugel zu drehen. Tippe auf eine sichtbare Markierung, um den Ort als Tourstopp hinzuzufügen oder wieder zu entfernen. **2D-Karte** und **Standortliste** stehen in der Oberflächenansicht zur Verfügung.
+
 ## Updates
 
 Wenn du von 1.8.0 kommst, installiere die aktuelle APK einmal über den Download oben. Ab 1.9.0 prüft die App beim Start und über **Updates** ohne GitHub-Anmeldung auf neue Versionen.
