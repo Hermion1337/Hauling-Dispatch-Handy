@@ -20,6 +20,8 @@ Vier Texturen wurden für Hauling Dispatch erstellt. Die Wolkenkarte verwendet C
 
 Ab **1.16.0** öffnet ein Tipp auf einen Planeten oder Mond dessen drehbare 3D-Kugel. Ziehe mit einem Finger, um die Kugel zu drehen. Tippe auf eine sichtbare Markierung, um den Ort als Tourstopp hinzuzufügen oder wieder zu entfernen. **2D-Karte** und **Standortliste** stehen in der Oberflächenansicht zur Verfügung.
 
+Ab **1.17.0** tragen Kopfleiste, Seitenleiste, Dialogköpfe und Kartenrahmen eine neue Oberfläche aus rostigem Stahl mit Lüftungsgittern und gelben Warnstreifen. Die Textur ist direkt in der APK enthalten und funktioniert offline.
+
 ## Updates
 
 Wenn du von 1.8.0 kommst, installiere die aktuelle APK einmal über den Download oben. Ab 1.9.0 prüft die App beim Start und über **Updates** ohne GitHub-Anmeldung auf neue Versionen.
