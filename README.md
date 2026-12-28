@@ -24,6 +24,8 @@ Ab **1.17.0** tragen Kopfleiste, Seitenleiste, Dialogköpfe und Kartenrahmen ein
 
 Ab **1.18.0** sprühen in Hauling und Mining kurze Funkenstöße hinter der Überschrift. Die Animation funktioniert offline. Bei aktivierter Einstellung für reduzierte Bewegung bleibt die Metallfläche statisch.
 
+Ab **1.19.0** zeigen die Sternenkarten von Pyro, Stanton und Nyx einen dunklen Weltraumhintergrund, leuchtende Zentralsterne, feine Umlaufbahnen sowie plastische Planeten und Monde. Der Funkenflug lässt sich in Hauling und Mining ein- und ausschalten. Nach einem Update listet das Fenster **Neuigkeiten** die Änderungen der installierten Version auf Deutsch oder Englisch auf.
+
 ## Updates
 
 Wenn du von 1.8.0 kommst, installiere die aktuelle APK einmal über den Download oben. Ab 1.9.0 prüft die App beim Start und über **Updates** ohne GitHub-Anmeldung auf neue Versionen.
