@@ -22,6 +22,8 @@ Ab **1.16.0** öffnet ein Tipp auf einen Planeten oder Mond dessen drehbare 3D-K
 
 Ab **1.17.0** tragen Kopfleiste, Seitenleiste, Dialogköpfe und Kartenrahmen eine neue Oberfläche aus rostigem Stahl mit Lüftungsgittern und gelben Warnstreifen. Die Textur ist direkt in der APK enthalten und funktioniert offline.
 
+Ab **1.18.0** sprühen in Hauling und Mining kurze Funkenstöße hinter der Überschrift. Die Animation funktioniert offline. Bei aktivierter Einstellung für reduzierte Bewegung bleibt die Metallfläche statisch.
+
 ## Updates
 
 Wenn du von 1.8.0 kommst, installiere die aktuelle APK einmal über den Download oben. Ab 1.9.0 prüft die App beim Start und über **Updates** ohne GitHub-Anmeldung auf neue Versionen.
