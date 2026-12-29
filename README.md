@@ -28,6 +28,8 @@ Ab **1.19.0** zeigen die Sternenkarten von Pyro, Stanton und Nyx einen dunklen W
 
 Ab **1.20.0** unterscheiden cyanfarbene Andocksymbole Raumstationen von goldenen Portalsymbolen für Sprungpunkte. Mit einer angeschlossenen Maus kannst du die 3D-Systemkarte in Pyro, Stanton und Nyx drehen und kippen. Ziehe rechts, um sie zu verschieben. Mit einem Finger verschiebst du die Karte weiterhin, mit zwei Fingern zoomst du.
 
+Ab **1.21.0** drehst und kippst du die 3D-Systemkarte in Hauling und Mining mit einem Finger. Mit zwei Fingern kannst du weiter zoomen und die Karte verschieben. Ein kurzer Tipp auf eine Markierung fügt einen Stopp hinzu oder entfernt ihn wieder. In der flachen Oberflächenkarte verschiebst du die Ansicht mit einem Finger.
+
 ## Updates
 
 Wenn du von 1.8.0 kommst, installiere die aktuelle APK einmal über den Download oben. Ab 1.9.0 prüft die App beim Start und über **Updates** ohne GitHub-Anmeldung auf neue Versionen.
